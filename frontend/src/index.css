@@ -1,0 +1,47 @@
+/* Item list row borders and link hover */
+.item-row {
+  border-bottom: 1px solid #f0f0f0;
+}
+.item-row:last-child {
+  border-bottom: none;
+}
+.item-link {
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: 500;
+}
+.item-link:hover {
+  text-decoration: underline;
+}
+.item-link:focus {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
+}
+.item-meta {
+  font-size: 14px;
+  color: #666;
+  margin-left: 8px;
+  font-weight: normal;
+}
+
+/* Skeleton loading state */
+.skeleton-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.skeleton-line {
+  display: block;
+  height: 14px;
+  background: linear-gradient(90deg, #eee 25%, #f5f5f5 50%, #eee 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shine 1.2s ease-in-out infinite;
+  border-radius: 4px;
+}
+@keyframes skeleton-shine {
+  to {
+    background-position: 200% 0;
+  }
+}
